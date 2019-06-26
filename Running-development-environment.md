@@ -1,0 +1,17 @@
+# Prerequisities
+
+python 3.7
+pipenv
+
+# Starting for the first time
+
+`
+git clone git@github.com:TampereHacklab/mylysa.git
+cd mylysa
+pipenv shell
+./manage.py makemigrations
+./manage.py migrate
+./manage.py createsuperuser
+./manage.py runserver
+`
+
