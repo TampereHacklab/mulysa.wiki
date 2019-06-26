@@ -1,7 +1,6 @@
 # Prerequisities
 
-python 3.7
-pipenv
+python 3.7 and pipenv
 
 # Starting for the first time
 
