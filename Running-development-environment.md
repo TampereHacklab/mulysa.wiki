@@ -5,13 +5,13 @@ pipenv
 
 # Starting for the first time
 
-`
-git clone git@github.com:TampereHacklab/mylysa.git
-cd mylysa
-pipenv shell
-./manage.py makemigrations
-./manage.py migrate
-./manage.py createsuperuser
-./manage.py runserver
-`
+
+`git clone git@github.com:TampereHacklab/mylysa.git`
+`cd mylysa`
+`pipenv shell`
+`./manage.py makemigrations`
+`./manage.py migrate`
+`./manage.py createsuperuser`
+`./manage.py runserver`
+
 
