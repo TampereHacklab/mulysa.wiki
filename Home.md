@@ -1,2 +1,2 @@
-Welcome to the mylysa wiki!
+Welcome to the mulysa wiki!
 
