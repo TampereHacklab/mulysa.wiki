@@ -1,4 +1,3 @@
-Here we will put onboarding materials
+Developing a Map of Mulysa
 
-
-![713984_logic puzzle locking people in cages _xl-1024-v1-0](https://github.com/user-attachments/assets/b8100953-ee7b-422a-8bb8-c5663190b360)
+<iframe width="768" height="432" src="https://miro.com/app/live-embed/uXjVLsR_Sdc=/?moveToViewport=-1066,-699,2987,1417&embedId=444164402457" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
