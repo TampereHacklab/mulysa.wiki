@@ -1,3 +1,4 @@
 Developing a Map of Mulysa
 
-<iframe width="768" height="432" src="https://miro.com/app/live-embed/uXjVLsR_Sdc=/?moveToViewport=-1066,-699,2987,1417&embedId=444164402457" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
+[https://miro.com/app/live-embed/uXjVLsR_Sdc=/](https://miro.com/app/live-embed/uXjVLsR_Sdc=/)
+[![image](https://github.com/user-attachments/assets/14504b95-8c8c-48d4-9b75-e32eb2d09e6c)](https://miro.com/app/live-embed/uXjVLsR_Sdc=/)
